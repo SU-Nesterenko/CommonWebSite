@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Курманов Радмир — домашняя страничка</title>
+	<style>
+		:root { --bg: #f2f5fa; --card: #ffffff; --text: #202b3d; --muted: #52627b; --accent: #285bb1; --line: #dbe4f2; }
+		@media (prefers-color-scheme: dark) {
+			:root { --bg: #141a25; --card: #1c2534; --text: #e7edf7; --muted: #aab8cf; --accent: #8bb7ff; --line: #303d52; }
+		}
+		body { margin: 0; background: var(--bg); color: var(--text);
+		       font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+		main { max-width: 760px; margin: 32px auto; padding: 0 16px; }
+		.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+		        padding: 22px 26px; margin-bottom: 18px; }
+		h1 { margin: 0 0 4px; font-size: 28px; line-height: 1.25; }
+		h2 { margin: 0 0 10px; font-size: 19px; }
+		p { margin: 0 0 8px; }
+		.sub { color: var(--muted); margin: 0; }
+		a { color: var(--accent); }
+		ul { margin: 0; padding-left: 20px; }
+		.back { display: inline-block; margin-bottom: 14px; }
+
+	</style>
+</head>
+<body>
+	<main>
+		<a class="back" href="index.htm">Общая страничка группы</a>
+
+		<section class="card">
+			<h1>Курманов Радмир Маратович</h1>
+			<p class="sub">Студент группы ЭУ-411</p>
+		</section>
+
+		<section class="card">
+			<h2>Обо мне</h2>
+			<p>Учусь в группе ЭУ-411. Интересуюсь финтехом и тем, как финансовые приложения помогают планировать расходы.</p>
+			<p>Это страница для задания #7 с использованием Git и GitHub.</p>
+		</section>
+
+		<section class="card">
+			<h2>Идея приложения «До стипендии»</h2>
+			<p>Это идея приложения для студенческого бюджета. В нём можно указать остаток денег, дату следующей стипендии и обязательные платежи.</p>
+		</section>
+
+		<section class="card">
+			<h2>Увлечения</h2>
+			<ul>
+				<li>компьютерные игры;</li>
+				<li>плавание;</li>
+				<li>музыка;</li>
+				<li>кино.</li>
+			</ul>
+		</section>
+	</main>
+</body>
+</html>
